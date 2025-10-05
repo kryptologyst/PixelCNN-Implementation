@@ -41,8 +41,8 @@ A comprehensive implementation of PixelCNN with modern deep learning techniques,
 ### Quick Setup
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/modern-pixelcnn.git
-cd modern-pixelcnn
+git clone https://github.com/kryptologyst/PixelCNN-Implementation.git
+cd PixelCNN-Implementation
 
 # Install dependencies
 pip install -r requirements.txt
